@@ -16,8 +16,8 @@ function Projects() {
       description:
         "My personal portfolio built with React, Tailwind CSS and Framer Motion.",
       image: "/portfolio.png",
-      github: "https://github.com/nouraelhoseny13-blip",
-      live: "",
+      github: "https://github.com/nouraelhoseny13-blip/portfolio",
+      live: "https://portfolio-gray-two-gkmk006nhr.vercel.app",
       coming: false,
     },
     {
